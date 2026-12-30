@@ -15,7 +15,7 @@ const portfolioData = {
     target: 'Pursuing M.Sc. in Data Science / Data Analytics in Germany for Summer Semester 2027.',
   },
   metrics: [
-    { id: 1, value: '3+', label: 'Live deployed apps', sort_order: 1 },
+    { id: 1, value: '4+', label: 'Live deployed apps', sort_order: 1 },
     { id: 2, value: '20%', label: 'Faster data retrieval', sort_order: 2 },
     { id: 3, value: '15%', label: 'Workflow speed gain', sort_order: 3 },
     { id: 4, value: 'B1', label: 'German coursework / Goethe-Institut', sort_order: 4 },
