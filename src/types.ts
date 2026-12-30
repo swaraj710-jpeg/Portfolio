@@ -23,6 +23,7 @@ export interface Project {
   id: number;
   slug: string;
   title: string;
+  subtitle?: string;
   tag: string;
   category: 'Data Science & ML' | 'Full-Stack Web';
   description: string;
@@ -30,7 +31,7 @@ export interface Project {
   live_url: string | null;
   live_label: string | null;
   github_url: string | null;
-  visual: 'radar' | 'energy' | 'grid' | 'sort';
+  visual: 'radar' | 'energy' | 'grid' | 'sort' | 'documents';
   sort_order: number;
 }
 

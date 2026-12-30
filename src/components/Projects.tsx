@@ -48,6 +48,17 @@ function ProjectVisual({ project }: { project: Project }) {
             <circle cx="104" cy="49" r="4" fill="#06B6D4" /><circle cx="104" cy="91" r="4" fill="#06B6D4" fillOpacity=".6" /><circle cx="104" cy="133" r="4" fill="#06B6D4" fillOpacity=".35" />
           </g>
         )}
+        {project.visual === 'documents' && (
+          <g>
+            <rect x="76" y="46" width="158" height="128" stroke="#06B6D4" strokeOpacity=".65" />
+            <rect x="286" y="46" width="158" height="128" stroke="#10B981" strokeOpacity=".65" />
+            <path d="M95 69H198M95 82H181M95 105H215M95 118H191M95 141H206" stroke="#64748B" strokeOpacity=".4" />
+            <path d="M305 69H408M305 82H391M305 105H421M305 118H397M305 141H412" stroke="#64748B" strokeOpacity=".4" />
+            <rect x="95" y="99" width="78" height="12" fill="#06B6D4" fillOpacity=".2" stroke="#06B6D4" strokeOpacity=".65" />
+            <rect x="305" y="135" width="88" height="12" fill="#10B981" fillOpacity=".18" stroke="#10B981" strokeOpacity=".65" />
+            <path d="M245 110H275M267 102L275 110L267 118" stroke="#64748B" strokeOpacity=".65" />
+          </g>
+        )}
       </svg>
       <span className="project-visual__corner" />
     </div>
@@ -75,7 +86,7 @@ function ProjectCard({ project, index, onOpenSpec }: { project: Project; index: 
         </div>
         <h3 className="font-display text-[clamp(1.7rem,3vw,2.65rem)] font-semibold leading-[1.02] tracking-[-0.045em] text-paper">
           {name}
-          {descriptor.length > 0 && <span className="mt-2 block font-sans text-[15px] font-normal leading-6 tracking-normal text-slate-400">{descriptor.join(' — ')}</span>}
+          {(project.subtitle || descriptor.length > 0) && <span className="mt-2 block font-sans text-[15px] font-normal leading-6 tracking-normal text-slate-400">{project.subtitle || descriptor.join(' — ')}</span>}
         </h3>
         <p className="mt-5 text-[14px] leading-7 text-slate-400">{project.description}</p>
         <div className="mt-6 flex flex-wrap gap-2">

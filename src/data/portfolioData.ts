@@ -36,6 +36,21 @@ const portfolioData = {
       sort_order: 1,
     },
     {
+      id: 5,
+      slug: 'studienlens',
+      title: 'StudienLens',
+      subtitle: 'Bilingual (EN/DE) RAG assistant for German university examination regulations',
+      tag: 'AI / RAG / FULL-STACK',
+      category: 'Data Science & ML',
+      description: 'Built and deployed a full-stack bilingual Q&A tool over official examination regulations (TU Dortmund M.Sc. Data Science & University of Kassel M.Sc. AI & Data Science FPO 2026 — 2 PDFs, 238 indexed chunks) with hybrid Qdrant + BM25 search, verified inline quote highlights, and a raw-cosine abstention gate, running at zero cost on Netlify and Render.',
+      stack: ['Python', 'FastAPI', 'Qdrant', 'BM25', 'Gemini API', 'React', 'TypeScript', 'Vite'],
+      live_url: 'https://studienlens.netlify.app',
+      live_label: 'Live Demo',
+      github_url: 'https://github.com/swaraj710-jpeg/studienlens',
+      visual: 'documents',
+      sort_order: 2,
+    },
+    {
       id: 2,
       slug: 'voltifi',
       title: 'VOLTIFI — EV Charging Infrastructure Portal',
@@ -47,7 +62,7 @@ const portfolioData = {
       live_label: 'Live Site',
       github_url: 'https://github.com/swaraj710-jpeg',
       visual: 'energy',
-      sort_order: 2,
+      sort_order: 3,
     },
     {
       id: 3,
@@ -61,7 +76,7 @@ const portfolioData = {
       live_label: null,
       github_url: 'https://github.com/swaraj710-jpeg',
       visual: 'grid',
-      sort_order: 3,
+      sort_order: 4,
     },
     {
       id: 4,
@@ -75,7 +90,7 @@ const portfolioData = {
       live_label: null,
       github_url: null,
       visual: 'sort',
-      sort_order: 4,
+      sort_order: 5,
     },
   ],
   experiences: [
